@@ -80,6 +80,14 @@ Suposiciones: la altura de la tabla es el eje del soporte (el tornillo está en 
 `manguito_h/2`); los hilos de alimentación entran a −15 mm, el hueco entre los manguitos VHF y UHF.
 Comprobación: `python test_plantilla.py`.
 
+## Verificación en configuración final
+
+Basado en [SARCNET: líneas de alimentación y baluns](https://www.sarcnet.org/feed-lines-and-baluns.html) y [SARCNET: antena de lazo](https://www.sarcnet.org/loop-antenna.html).
+
+- Confirma cada banda (VHF y UHF) con el mástil y el coaxial definitivos, no solo en banco.
+- Mide S11 con y sin un choque adecuado para esa banda y mantén fija la ruta del cable. Si cambia, comprueba si el choque también reduce la sensibilidad de la lectura a cambios de ruta.
+- Una ROE o S11 buenos no demuestran polarización circular; compruébala por separado.
+
 ## Consejos
 
 - Si la varilla de cortina es metálica, el hilo nunca debe tocarla: usa siempre la punta y las grapas.
